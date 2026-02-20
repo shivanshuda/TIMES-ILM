@@ -1,0 +1,66 @@
+Uploading img-1.jpg...
+Uploaded ID: 6996f02d0c10c0225e89f54c
+Saving Image via save_image_article API...
+Save Response:
+{
+  "type": "3-0.0",
+  "@id": "3834ec29-c5fa-4708-bdd8-fe4e09a9e28f",
+  "currentUserId": "shivanshu.agrawal@timesinternet.in",
+  "name": "Test Image 1771499567",
+  "parents": [
+    {
+      "parentId": 128542051,
+      "hostId": 140,
+      "activationStatus": "ACTIVE",
+      "cmsHostDefinition": {
+        "hostId": 140
+      }
+    }
+  ],
+  "activationStatus": "ACTIVE",
+  "liveBlogEntity": false,
+  "cmsKeywords": [],
+  "taxonomyTags": [],
+  "originalContentInfo": {
+    "damType": {
+      "damid": "6996f02d0c10c0225e89f54c",
+      "dataSource": "DEMO6",
+      "dataSourceId": "94d3189eb814ad6e27e30ab9680ea65a",
+      "mimetype": "WEBP"
+    },
+    "originalContentDam": {
+      "damid": "6996f02d0c10c0225e89f54c",
+      "dataSource": "DEMO6",
+      "dataSourceId": "94d3189eb814ad6e27e30ab9680ea65a",
+      "mimetype": "WEBP"
+    }
+  },
+  "isOverRideLinkRequired": false,
+  "wiresViewState": "REPUBLISH",
+  "liveBlogSnippetVotingEnableflag": false,
+  "agencyDetails": {},
+  "socialData": [],
+  "commentDetails": [],
+  "pageViewsData": [],
+  "viewVersion": 0,
+  "imgCapType": 0,
+  "rmid": 0,
+  "imageInput": {
+    "type": "1",
+    "id": "6996f02d0c10c0225e89f54c",
+    "dataSource": "DEMO6",
+    "photoDataLength": 0,
+    "imageSource": "DAMTEMPMEDIA",
+    "binaryModified": true,
+    "mimeType": "WEBP"
+  },
+  "imageByteUpdationFlag": false,
+  "isBinaryModified": false,
+  "movedEntity": false,
+  "btPrintFlag": false,
+  "copiedEntity": false,
+  "pushToChildrenValue": false,
+  "replacedEntity": false,
+  "delete": false,
+  "entityType": "IMAGES"
+}

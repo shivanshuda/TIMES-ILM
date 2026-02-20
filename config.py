@@ -1,0 +1,19 @@
+
+import os
+
+# Base URL from user
+BASE_DOMAIN = "https://app.publishstory.co"
+
+# Derived Base URLs
+BASE_URL_CMSLITE = f"{BASE_DOMAIN}/cmslite"
+BASE_URL_API = f"{BASE_DOMAIN}/api"
+BASE_URL_ADMIN = f"{BASE_DOMAIN}/admin"
+
+# Auth Token (JWT)
+AUTH_TOKEN = os.environ.get('CMS_AUTH_TOKEN', "eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJzaGl2YW5zaHUuYWdyYXdhbEB0aW1lc2ludGVybmV0LmluIiwidXNlckRldGFpbHMiOnsidXVpZCI6IjcjIzQxOCMjMTk0MjQxMTQ1NyIsInVzZXJFbWFpbCI6InNoaXZhbnNodS5hZ3Jhd2FsQHRpbWVzaW50ZXJuZXQuaW4iLCJwbGFuIjoiUExBVElOVU0gRU5URVJQUklTRSIsImF1dGhUb2tlbiI6ImZmMzI4M2YxZGU1NGI4MTE4MjhkMjE1NjliNTg0ZTA5NzMzOTY3MGE5NWViMGIwYTkzNmJlNzI0MTY5NzJiNTQiLCJ0ZW5hbnRJZCI6NywiaG9zdElkIjo0MTgsInJlYWRIb3N0cyI6WzQxOF0sIndyaXRlSG9zdHMiOls0MThdfSwiaWF0IjoxNzcxMzQ2NzE4LCJleHAiOjE3NzEzNTAzMTh9.H648OajUbviWvZnUnNKjuh6cKoTfMJEnFr4q0EVXhGg")
+
+# Host ID
+DEFAULT_HOST_ID = 418
+
+# Default User ID for uploads
+DEFAULT_USER_ID = "cms_admin"
